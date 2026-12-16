@@ -31,8 +31,8 @@ export class Auth {
     if (this.esModoLogin()) {
       // FLUJO DE LOGIN
       this.authService.login({
-        userLogin: this.userLogin(),
-        userPassword: this.userPassword()
+        login: this.userLogin(),
+        password: this.userPassword()
       }).subscribe({
         next: () => this.router.navigate(['/dashboard']),
         error: () => this.mensajeError.set('Usuario o contraseña incorrectos.')

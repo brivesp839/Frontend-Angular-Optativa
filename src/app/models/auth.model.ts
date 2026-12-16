@@ -1,6 +1,6 @@
 export interface LoginRequest {
-userLogin: string;
-userPassword: string;
+login: string;
+password: string;
 }
 
 export interface AuthResponse {
